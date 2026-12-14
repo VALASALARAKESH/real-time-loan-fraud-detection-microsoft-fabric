@@ -1,0 +1,7 @@
+// Run management commands separately in the target KQL database.
+.create table Ingestion_table (event_id:string, event_ts:datetime, customer:dynamic, application:dynamic, device:dynamic)
+
+// Configure Eventstream JSON field mapping to this schema. Inspection query:
+Ingestion_table
+| project event_id, event_ts, application_id=tostring(application.application_id), device_type=tostring(device.device_type)
+| take 100

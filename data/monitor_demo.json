@@ -1,0 +1,284 @@
+{
+  "applications": [
+    {
+      "application_id": "demo-APP1",
+      "event_id": "demo-EVT1",
+      "customer_id": "CUST1",
+      "event_ts": "2026-01-15T12:00:00+00:00",
+      "device_id": "DEV1",
+      "device_type": "ANDROID",
+      "requested_amount": "298389",
+      "bureau": {
+        "credit_score": 710,
+        "report_date": "2026-01-01",
+        "active_loans": 2
+      },
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP2",
+      "event_id": "demo-EVT2",
+      "customer_id": "CUST2",
+      "event_ts": "2026-01-15T12:00:01+00:00",
+      "device_id": "DEV2",
+      "device_type": "WEB",
+      "requested_amount": "117473",
+      "bureau": {
+        "credit_score": 680,
+        "report_date": "2026-01-01",
+        "active_loans": 1
+      },
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP3",
+      "event_id": "demo-EVT3",
+      "customer_id": "CUST3",
+      "event_ts": "2026-01-15T12:00:02+00:00",
+      "device_id": "DEV3",
+      "device_type": "ANDROID",
+      "requested_amount": "452417",
+      "bureau": {
+        "credit_score": 720,
+        "report_date": "2026-01-02",
+        "active_loans": 2
+      },
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP4",
+      "event_id": "demo-EVT4",
+      "customer_id": "CUST4",
+      "event_ts": "2026-01-15T12:00:03+00:00",
+      "device_id": "DEV4",
+      "device_type": "WEB",
+      "requested_amount": "253962",
+      "bureau": {
+        "credit_score": 690,
+        "report_date": "2026-01-03",
+        "active_loans": 1
+      },
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP5",
+      "event_id": "demo-EVT5",
+      "customer_id": "CUST5",
+      "event_ts": "2026-01-15T12:00:04+00:00",
+      "device_id": "DEV5",
+      "device_type": "WEB",
+      "requested_amount": "760800",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP6",
+      "event_id": "demo-EVT6",
+      "customer_id": "CUST6",
+      "event_ts": "2026-01-15T12:00:05+00:00",
+      "device_id": "DEV6",
+      "device_type": "WEB",
+      "requested_amount": "481029",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP7",
+      "event_id": "demo-EVT7",
+      "customer_id": "CUST7",
+      "event_ts": "2026-01-15T12:00:06+00:00",
+      "device_id": "DEV7",
+      "device_type": "IOS",
+      "requested_amount": "742052",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP8",
+      "event_id": "demo-EVT8",
+      "customer_id": "CUST8",
+      "event_ts": "2026-01-15T12:00:07+00:00",
+      "device_id": "DEV8",
+      "device_type": "IOS",
+      "requested_amount": "235772",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP9",
+      "event_id": "demo-EVT9",
+      "customer_id": "CUST9",
+      "event_ts": "2026-01-15T12:00:08+00:00",
+      "device_id": "DEV9",
+      "device_type": "IOS",
+      "requested_amount": "111414",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP10",
+      "event_id": "demo-EVT10",
+      "customer_id": "CUST10",
+      "event_ts": "2026-01-15T12:00:09+00:00",
+      "device_id": "DEV10",
+      "device_type": "ANDROID",
+      "requested_amount": "856335",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP11",
+      "event_id": "demo-EVT11",
+      "customer_id": "CUST11",
+      "event_ts": "2026-01-15T12:00:10+00:00",
+      "device_id": "DEV11",
+      "device_type": "IOS",
+      "requested_amount": "977096",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP12",
+      "event_id": "demo-EVT12",
+      "customer_id": "CUST12",
+      "event_ts": "2026-01-15T12:00:11+00:00",
+      "device_id": "DEV12",
+      "device_type": "WEB",
+      "requested_amount": "879693",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP13",
+      "event_id": "demo-EVT13",
+      "customer_id": "CUST1",
+      "event_ts": "2026-01-15T12:00:12+00:00",
+      "device_id": "DEV1",
+      "device_type": "ANDROID",
+      "requested_amount": "748797",
+      "bureau": {
+        "credit_score": 710,
+        "report_date": "2026-01-01",
+        "active_loans": 2
+      },
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP14",
+      "event_id": "demo-EVT14",
+      "customer_id": "CUST2",
+      "event_ts": "2026-01-15T12:00:13+00:00",
+      "device_id": "DEV2",
+      "device_type": "IOS",
+      "requested_amount": "820620",
+      "bureau": {
+        "credit_score": 680,
+        "report_date": "2026-01-01",
+        "active_loans": 1
+      },
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP15",
+      "event_id": "demo-EVT15",
+      "customer_id": "CUST3",
+      "event_ts": "2026-01-15T12:00:14+00:00",
+      "device_id": "DEV3",
+      "device_type": "IOS",
+      "requested_amount": "408591",
+      "bureau": {
+        "credit_score": 720,
+        "report_date": "2026-01-02",
+        "active_loans": 2
+      },
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP16",
+      "event_id": "demo-EVT16",
+      "customer_id": "CUST4",
+      "event_ts": "2026-01-15T12:00:15+00:00",
+      "device_id": "DEV4",
+      "device_type": "IOS",
+      "requested_amount": "180555",
+      "bureau": {
+        "credit_score": 690,
+        "report_date": "2026-01-03",
+        "active_loans": 1
+      },
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP17",
+      "event_id": "demo-EVT17",
+      "customer_id": "CUST5",
+      "event_ts": "2026-01-15T12:00:16+00:00",
+      "device_id": "DEV5",
+      "device_type": "WEB",
+      "requested_amount": "289946",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP18",
+      "event_id": "demo-EVT18",
+      "customer_id": "CUST6",
+      "event_ts": "2026-01-15T12:00:17+00:00",
+      "device_id": "DEV6",
+      "device_type": "WEB",
+      "requested_amount": "189451",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP19",
+      "event_id": "demo-EVT19",
+      "customer_id": "CUST7",
+      "event_ts": "2026-01-15T12:00:18+00:00",
+      "device_id": "DEV7",
+      "device_type": "IOS",
+      "requested_amount": "407887",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    },
+    {
+      "application_id": "demo-APP20",
+      "event_id": "demo-EVT20",
+      "customer_id": "CUST8",
+      "event_ts": "2026-01-15T12:00:19+00:00",
+      "device_id": "DEV8",
+      "device_type": "ANDROID",
+      "requested_amount": "350035",
+      "bureau": null,
+      "review_reasons": [],
+      "review_required": false
+    }
+  ],
+  "rejected": [],
+  "duplicate_events": 0,
+  "summary": {
+    "applications": 20,
+    "review_candidates": 0,
+    "matched_bureau": 8
+  },
+  "rejected_bureau_rows": 0
+}

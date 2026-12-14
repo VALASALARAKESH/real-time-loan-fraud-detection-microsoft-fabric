@@ -1,0 +1,18 @@
+// Each query is independent. These are review signals, not fraud verdicts.
+Ingestion_table
+| where event_ts > ago(1h)
+| summarize Events=count(), UniqueEvents=dcount(event_id) by bin(event_ts, 5m)
+| order by event_ts asc
+
+// Exact count by device after excluding repeated event IDs with conflicting payloads.
+// Fixed 10-minute tumbling buckets, not the local prototype's rolling window.
+let canonical_events = Ingestion_table
+| where event_ts > ago(1h) and isnotempty(event_id)
+| summarize arg_max(event_ts, *), payloads=make_set(tostring(pack_array(customer, application, device, event_ts)),2) by event_id
+| where array_length(payloads)==1;
+canonical_events
+| extend device_id=tostring(device.device_id), customer_id=tostring(customer.customer_id)
+| where isnotempty(device_id) and isnotempty(customer_id)
+| summarize Customers=make_set(customer_id, 3) by device_id, bin(event_ts,10m)
+| where array_length(Customers)>=3
+| project device_id, event_ts, review_reason='shared_device_review'
